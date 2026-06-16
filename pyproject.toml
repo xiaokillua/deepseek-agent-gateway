@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepseek-agent-gateway"
+version = "0.1.0"
+description = "Local DeepSeek API gateway for agent tools using the official API."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "DeepSeek Agent Gateway contributors" }
+]
+keywords = [
+  "deepseek",
+  "agent",
+  "ai-agents",
+  "openai-compatible",
+  "gateway",
+  "llm",
+  "codex",
+  "openclaw",
+  "hermes"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: Proxy Servers",
+  "Topic :: Software Development :: Libraries :: Application Frameworks"
+]
+
+[project.urls]
+Homepage = "https://github.com/xiaokillua/deepseek-agent-gateway"
+Documentation = "https://github.com/xiaokillua/deepseek-agent-gateway#readme"
+Issues = "https://github.com/xiaokillua/deepseek-agent-gateway/issues"
+DeepSeekAPI = "https://api-docs.deepseek.com/"
+
+[project.scripts]
+deepseek-agent-gateway = "deepseek_agent_gateway.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

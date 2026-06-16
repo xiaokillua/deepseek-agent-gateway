@@ -1,0 +1,5 @@
+include README.zh-CN.md
+include SECURITY.md
+include CONTRIBUTING.md
+recursive-include examples *
+recursive-include agent-skill *

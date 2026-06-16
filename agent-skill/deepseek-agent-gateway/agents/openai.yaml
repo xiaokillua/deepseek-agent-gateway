@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Agent Gateway"
+  short_description: "Connect agents to a local DeepSeek API gateway"
+  default_prompt: "Use $deepseek-agent-gateway to connect this agent to my local DeepSeek gateway safely."
